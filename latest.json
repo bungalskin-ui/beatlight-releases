@@ -1,27 +1,29 @@
 {
-  "version": "2.9.3",
+  "version": "2.9.5",
   "shell": 1,
-  "notes": "• Neu: Ruhiges Standbild-Icon, das Dock-Icon bewegt sich nicht mehr",
+  "notes": "• Sicherer: Updates sind jetzt digital signiert, BeatLight installiert nur geprüfte Updates\n• Sperrfenster: „Öffne die Gaffabox und melde dich an“ statt Toolbox\n• Kleinere Verbesserungen und Aufräumarbeiten",
   "page": "https://github.com/bungalskin-ui/beatlight-releases",
   "asset": {
-    "file": "app-2.9.3.asar",
-    "sha256": "9c11647e415e9fbb8c2001c7c96f4f7a6153f682385c5473d45f31ca119e2e93",
-    "size": 3343349
+    "file": "app-2.9.5.asar",
+    "sha256": "026b0e2d2a4dfd7fc42ab2b575286ee8bcda227777034baa3cdb3e491df30bd7",
+    "size": 3363787
   },
   "assets": [
     {
       "file": "BeatLight-Mac-AppleSilicon-M1-M2-M3-M4.zip",
-      "url": "https://github.com/bungalskin-ui/beatlight-releases/releases/download/v2.9.3/BeatLight-Mac-AppleSilicon-M1-M2-M3-M4.zip",
-      "sha256": "607f186add4080641899675b1ba8d99b3073e63cd0f63f1b3b436d0704e8b0b0",
-      "size": 132951870,
+      "url": "https://github.com/bungalskin-ui/beatlight-releases/releases/download/v2.9.5/BeatLight-Mac-AppleSilicon-M1-M2-M3-M4.zip",
+      "sha256": "04aff6c7283244e46b484b790fed3dc732b1d6fb6602504b1f00451d5b611e62",
+      "size": 132959562,
       "arch": "arm64"
     },
     {
       "file": "BeatLight-Mac-Intel.zip",
-      "url": "https://github.com/bungalskin-ui/beatlight-releases/releases/download/v2.9.3/BeatLight-Mac-Intel.zip",
-      "sha256": "c4635f034c57ae85444b368f268847039ade24890628bdeebd8cb87c92822cef",
-      "size": 139944543,
+      "url": "https://github.com/bungalskin-ui/beatlight-releases/releases/download/v2.9.5/BeatLight-Mac-Intel.zip",
+      "sha256": "eff1121dc577d6a1980630029d7f7d36ac66d232c8845482eadd54ca519c2058",
+      "size": 139952210,
       "arch": "x86_64"
     }
-  ]
+  ],
+  "signed": "eyJ2ZXJzaW9uIjoiMi45LjUiLCJzaGVsbCI6MSwibm90ZXMiOiLigKIgU2ljaGVyZXI6IFVwZGF0ZXMgc2luZCBqZXR6dCBkaWdpdGFsIHNpZ25pZXJ0LCBCZWF0TGlnaHQgaW5zdGFsbGllcnQgbnVyIGdlcHLDvGZ0ZSBVcGRhdGVzXG7igKIgU3BlcnJmZW5zdGVyOiDigJ7DlmZmbmUgZGllIEdhZmZhYm94IHVuZCBtZWxkZSBkaWNoIGFu4oCcIHN0YXR0IFRvb2xib3hcbuKAoiBLbGVpbmVyZSBWZXJiZXNzZXJ1bmdlbiB1bmQgQXVmcsOkdW1hcmJlaXRlbiIsInBhZ2UiOiJodHRwczovL2dpdGh1Yi5jb20vYnVuZ2Fsc2tpbi11aS9iZWF0bGlnaHQtcmVsZWFzZXMiLCJhc3NldCI6eyJmaWxlIjoiYXBwLTIuOS41LmFzYXIiLCJzaGEyNTYiOiIwMjZiMGUyZDJhNGRmZDdmYzQyYWIyYjU3NTI4NmVlOGJjZGEyMjc3NzcwMzRiYWEzY2RiM2U0OTFkZjMwYmQ3Iiwic2l6ZSI6MzM2Mzc4N30sImFzc2V0cyI6W3siZmlsZSI6IkJlYXRMaWdodC1NYWMtQXBwbGVTaWxpY29uLU0xLU0yLU0zLU00LnppcCIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9idW5nYWxza2luLXVpL2JlYXRsaWdodC1yZWxlYXNlcy9yZWxlYXNlcy9kb3dubG9hZC92Mi45LjUvQmVhdExpZ2h0LU1hYy1BcHBsZVNpbGljb24tTTEtTTItTTMtTTQuemlwIiwic2hhMjU2IjoiMDRhZmY2YzcyODMyNDRlNDZiNDg0Yjc5MGZlZDNkYzczMmIxZDZmYjY2MDI1MDRiMWYwMDQ1MWQ1YjYxMWU2MiIsInNpemUiOjEzMjk1OTU2MiwiYXJjaCI6ImFybTY0In0seyJmaWxlIjoiQmVhdExpZ2h0LU1hYy1JbnRlbC56aXAiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vYnVuZ2Fsc2tpbi11aS9iZWF0bGlnaHQtcmVsZWFzZXMvcmVsZWFzZXMvZG93bmxvYWQvdjIuOS41L0JlYXRMaWdodC1NYWMtSW50ZWwuemlwIiwic2hhMjU2IjoiZWZmMTEyMWRjNTc3ZDZhMTk4MDYzMDAyOWQ3ZjdkMzZhYzY2ZDIzMmM4ODQ1NDgyZWFkZDU0Y2E1MTljMjA1OCIsInNpemUiOjEzOTk1MjIxMCwiYXJjaCI6Ing4Nl82NCJ9XX0=",
+  "signature": "xrmcFniIv1jFS055JFEkfbhbP8f9juYqAPLGGjuPuOIU7i0Ec3xuw7bFFMBl355wlxJ4H+F4ZPC4sqnKyUjFAg=="
 }
