@@ -1,29 +1,29 @@
 {
-  "version": "2.10.2",
+  "version": "2.10.3",
   "shell": 1,
-  "notes": "Übersichtlicher und einfacher – mit Show-Check und Notbild.\n• Einfach | Profi oben rechts: Einfach zeigt nur Szenen, Ablauf, Medien, Master, Audio und Ausgabe\n• Neu: Show-Check prüft vor der Show Ausgabe, Audio, Beat, Grafik und DMX und sagt, was zu tun ist\n• Neu: Notbild (Taste N) zeigt sofort ein ruhiges Logo auf allen Ausgängen, auch wenn die Grafik hängt\n• Blackout deutlicher, Tastenkürzel direkt an den Knöpfen\n• Status immer mit Wort, z. B. „DMX bereit“ oder „Audio: Demo“\n• Hinweise stapeln sich nicht mehr über den Reglern\n• Testversionen nutzen nie deine echte Freischaltung",
+  "notes": "Effekte lassen sich jetzt klar sehen und ausschalten.\n• Oben im Tab Effekte: wie viele Effekte an sind und ein Knopf „Alle Effekte aus“ (Strg/⌘ + Z macht es rückgängig)\n• Die Bereiche Gesamt, Ebene und Clip zeigen, wie viele Effekte dort an sind, und öffnen dort, wo Effekte sind\n• Jeder Effekt hat einen Schalter An/Aus und „Entfernen“, im Raster sind aktive Effekte markiert\n• Auch in der Einfach-Ansicht siehst du, wenn Effekte an sind, und schaltest sie mit einem Klick aus",
   "page": "https://github.com/bungalskin-ui/beatlight-releases",
   "asset": {
-    "file": "app-2.10.2.asar",
-    "sha256": "7c02976cb0546c09de3fd8731899aee579e38eb1f1c7ce0c5cd75e17ab8d69e0",
-    "size": 3391190
+    "file": "app-2.10.3.asar",
+    "sha256": "9671b38bf05b3a14638176364f24fb8bb7a78b39542a2b913e4114e1be06573a",
+    "size": 2618846
   },
   "assets": [
     {
       "file": "BeatLight-Mac-AppleSilicon-M1-M2-M3-M4.zip",
-      "url": "https://github.com/bungalskin-ui/beatlight-releases/releases/download/v2.10.2/BeatLight-Mac-AppleSilicon-M1-M2-M3-M4.zip",
-      "sha256": "2721529909399b18e57c1e3f72ba602fc486f53dc3e2e2d85f8098c609997e6f",
-      "size": 132967430,
+      "url": "https://github.com/bungalskin-ui/beatlight-releases/releases/download/v2.10.3/BeatLight-Mac-AppleSilicon-M1-M2-M3-M4.zip",
+      "sha256": "f8ecfd2c6c88e2db9382360bf0440a98edb872b590074a7a6374f32b7605a5da",
+      "size": 130502978,
       "arch": "arm64"
     },
     {
       "file": "BeatLight-Mac-Intel.zip",
-      "url": "https://github.com/bungalskin-ui/beatlight-releases/releases/download/v2.10.2/BeatLight-Mac-Intel.zip",
-      "sha256": "4e2b7bcc9ec9f54b3153e45589d19f3689b013bf264f37c474ce58a8d236916f",
-      "size": 139959959,
+      "url": "https://github.com/bungalskin-ui/beatlight-releases/releases/download/v2.10.3/BeatLight-Mac-Intel.zip",
+      "sha256": "09318c7e74ba827c55c449c38c5213c773183dc0a0a2d48fc0a1535e1fd35b66",
+      "size": 137495613,
       "arch": "x86_64"
     }
   ],
-  "signed": "eyJ2ZXJzaW9uIjoiMi4xMC4yIiwic2hlbGwiOjEsIm5vdGVzIjoiw5xiZXJzaWNodGxpY2hlciB1bmQgZWluZmFjaGVyIOKAkyBtaXQgU2hvdy1DaGVjayB1bmQgTm90YmlsZC5cbuKAoiBFaW5mYWNoIHwgUHJvZmkgb2JlbiByZWNodHM6IEVpbmZhY2ggemVpZ3QgbnVyIFN6ZW5lbiwgQWJsYXVmLCBNZWRpZW4sIE1hc3RlciwgQXVkaW8gdW5kIEF1c2dhYmVcbuKAoiBOZXU6IFNob3ctQ2hlY2sgcHLDvGZ0IHZvciBkZXIgU2hvdyBBdXNnYWJlLCBBdWRpbywgQmVhdCwgR3JhZmlrIHVuZCBETVggdW5kIHNhZ3QsIHdhcyB6dSB0dW4gaXN0XG7igKIgTmV1OiBOb3RiaWxkIChUYXN0ZSBOKSB6ZWlndCBzb2ZvcnQgZWluIHJ1aGlnZXMgTG9nbyBhdWYgYWxsZW4gQXVzZ8OkbmdlbiwgYXVjaCB3ZW5uIGRpZSBHcmFmaWsgaMOkbmd0XG7igKIgQmxhY2tvdXQgZGV1dGxpY2hlciwgVGFzdGVua8O8cnplbCBkaXJla3QgYW4gZGVuIEtuw7ZwZmVuXG7igKIgU3RhdHVzIGltbWVyIG1pdCBXb3J0LCB6LiBCLiDigJ5ETVggYmVyZWl04oCcIG9kZXIg4oCeQXVkaW86IERlbW/igJxcbuKAoiBIaW53ZWlzZSBzdGFwZWxuIHNpY2ggbmljaHQgbWVociDDvGJlciBkZW4gUmVnbGVyblxu4oCiIFRlc3R2ZXJzaW9uZW4gbnV0emVuIG5pZSBkZWluZSBlY2h0ZSBGcmVpc2NoYWx0dW5nIiwicGFnZSI6Imh0dHBzOi8vZ2l0aHViLmNvbS9idW5nYWxza2luLXVpL2JlYXRsaWdodC1yZWxlYXNlcyIsImFzc2V0Ijp7ImZpbGUiOiJhcHAtMi4xMC4yLmFzYXIiLCJzaGEyNTYiOiI3YzAyOTc2Y2IwNTQ2YzA5ZGUzZmQ4NzMxODk5YWVlNTc5ZTM4ZWIxZjFjN2NlMGM1Y2Q3NWUxN2FiOGQ2OWUwIiwic2l6ZSI6MzM5MTE5MH0sImFzc2V0cyI6W3siZmlsZSI6IkJlYXRMaWdodC1NYWMtQXBwbGVTaWxpY29uLU0xLU0yLU0zLU00LnppcCIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9idW5nYWxza2luLXVpL2JlYXRsaWdodC1yZWxlYXNlcy9yZWxlYXNlcy9kb3dubG9hZC92Mi4xMC4yL0JlYXRMaWdodC1NYWMtQXBwbGVTaWxpY29uLU0xLU0yLU0zLU00LnppcCIsInNoYTI1NiI6IjI3MjE1Mjk5MDkzOTliMThlNTdjMWUzZjcyYmE2MDJmYzQ4NmY1M2RjM2UyZTJkODVmODA5OGM2MDk5OTdlNmYiLCJzaXplIjoxMzI5Njc0MzAsImFyY2giOiJhcm02NCJ9LHsiZmlsZSI6IkJlYXRMaWdodC1NYWMtSW50ZWwuemlwIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2J1bmdhbHNraW4tdWkvYmVhdGxpZ2h0LXJlbGVhc2VzL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjEwLjIvQmVhdExpZ2h0LU1hYy1JbnRlbC56aXAiLCJzaGEyNTYiOiI0ZTJiN2JjYzllYzlmNTRiMzE1M2U0NTU4OWQxOWYzNjg5YjAxM2JmMjY0ZjM3YzQ3NGNlNThhOGQyMzY5MTZmIiwic2l6ZSI6MTM5OTU5OTU5LCJhcmNoIjoieDg2XzY0In1dfQ==",
-  "signature": "MzWSH1ryqx88d1jfxic2dsqASOyl4fitrHYfs43jjCNJoynHb7I8NDEYdrlDoYsJkQexs8GVT8vyPZzZyx46DQ=="
+  "signed": "eyJ2ZXJzaW9uIjoiMi4xMC4zIiwic2hlbGwiOjEsIm5vdGVzIjoiRWZmZWt0ZSBsYXNzZW4gc2ljaCBqZXR6dCBrbGFyIHNlaGVuIHVuZCBhdXNzY2hhbHRlbi5cbuKAoiBPYmVuIGltIFRhYiBFZmZla3RlOiB3aWUgdmllbGUgRWZmZWt0ZSBhbiBzaW5kIHVuZCBlaW4gS25vcGYg4oCeQWxsZSBFZmZla3RlIGF1c+KAnCAoU3RyZy/ijJggKyBaIG1hY2h0IGVzIHLDvGNrZ8OkbmdpZylcbuKAoiBEaWUgQmVyZWljaGUgR2VzYW10LCBFYmVuZSB1bmQgQ2xpcCB6ZWlnZW4sIHdpZSB2aWVsZSBFZmZla3RlIGRvcnQgYW4gc2luZCwgdW5kIMO2ZmZuZW4gZG9ydCwgd28gRWZmZWt0ZSBzaW5kXG7igKIgSmVkZXIgRWZmZWt0IGhhdCBlaW5lbiBTY2hhbHRlciBBbi9BdXMgdW5kIOKAnkVudGZlcm5lbuKAnCwgaW0gUmFzdGVyIHNpbmQgYWt0aXZlIEVmZmVrdGUgbWFya2llcnRcbuKAoiBBdWNoIGluIGRlciBFaW5mYWNoLUFuc2ljaHQgc2llaHN0IGR1LCB3ZW5uIEVmZmVrdGUgYW4gc2luZCwgdW5kIHNjaGFsdGVzdCBzaWUgbWl0IGVpbmVtIEtsaWNrIGF1cyIsInBhZ2UiOiJodHRwczovL2dpdGh1Yi5jb20vYnVuZ2Fsc2tpbi11aS9iZWF0bGlnaHQtcmVsZWFzZXMiLCJhc3NldCI6eyJmaWxlIjoiYXBwLTIuMTAuMy5hc2FyIiwic2hhMjU2IjoiOTY3MWIzOGJmMDViM2ExNDYzODE3NjM2NGYyNGZiOGJiN2E3OGIzOTU0MmEyYjkxM2U0MTE0ZTFiZTA2NTczYSIsInNpemUiOjI2MTg4NDZ9LCJhc3NldHMiOlt7ImZpbGUiOiJCZWF0TGlnaHQtTWFjLUFwcGxlU2lsaWNvbi1NMS1NMi1NMy1NNC56aXAiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vYnVuZ2Fsc2tpbi11aS9iZWF0bGlnaHQtcmVsZWFzZXMvcmVsZWFzZXMvZG93bmxvYWQvdjIuMTAuMy9CZWF0TGlnaHQtTWFjLUFwcGxlU2lsaWNvbi1NMS1NMi1NMy1NNC56aXAiLCJzaGEyNTYiOiJmOGVjZmQyYzZjODhlMmRiOTM4MjM2MGJmMDQ0MGE5OGVkYjg3MmI1OTAwNzRhN2E2Mzc0ZjMyYjc2MDVhNWRhIiwic2l6ZSI6MTMwNTAyOTc4LCJhcmNoIjoiYXJtNjQifSx7ImZpbGUiOiJCZWF0TGlnaHQtTWFjLUludGVsLnppcCIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9idW5nYWxza2luLXVpL2JlYXRsaWdodC1yZWxlYXNlcy9yZWxlYXNlcy9kb3dubG9hZC92Mi4xMC4zL0JlYXRMaWdodC1NYWMtSW50ZWwuemlwIiwic2hhMjU2IjoiMDkzMThjN2U3NGJhODI3YzU1YzQ0OWMzOGM1MjEzYzc3MzE4M2RjMGEwYTJkNDhmYzBhMTUzNWUxZmQzNWI2NiIsInNpemUiOjEzNzQ5NTYxMywiYXJjaCI6Ing4Nl82NCJ9XX0=",
+  "signature": "6ru28jLUiKFakh2wny/E+NAOG8vFXh5cnjlYc/gNGtM0IwLovuRPMuDVGsLnD54SCFZcVgv6epz/YMoHbFUcAQ=="
 }
